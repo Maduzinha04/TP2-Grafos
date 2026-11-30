@@ -93,7 +93,7 @@ public class ExperimentoRunner {
         for (String arquivo : arquivos) {
             IGraph la = LeitorGrafo.ler("dados/" + arquivo, false);
             IGraph ma = LeitorGrafo.ler("dados/" + arquivo, true);
-            for (int i = 0; i < 15; i++) {
+            for (int i = 0; i < 50; i++) {
                 sink = Dijkstra.executar(la, 0)
                     .getDistancias()[la.numVertices() - 1];
                 sink = Dijkstra.executar(ma, 0)
